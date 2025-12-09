@@ -35,4 +35,6 @@ public class StudentController {
         studentService.deleteStudent(id);
         return "Deleted successfully";
     }
+
+    
 }

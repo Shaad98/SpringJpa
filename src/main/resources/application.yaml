@@ -3,7 +3,7 @@ spring:
     name: rest
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/rest_db
+    url: jdbc:postgresql://localhost:5432/hospital_db
     username: postgres
     password: Shaad#98
     driver-class-name: org.postgresql.Driver
@@ -12,6 +12,14 @@ spring:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
     hibernate:
       ddl-auto: update
+      # create-drop --> create dbs while stop it will drop
+      # create ---> while start it will drop all and create new one after stop no drop 
+      # update --> any change you do in code that reflect no delete (development)
+      # validate --> relationship same eneities confirms or not (any change not match error it is good instead of making schema dirty)
+
+      # none --> 
+
+
     show-sql: true
     # properties:
     #   hibernate:
