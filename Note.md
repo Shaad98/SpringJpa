@@ -1,4 +1,5 @@
-# Attempting Other method on declared path
+# Attempting Other method on declared path  
+
 {
     "timestamp": "2025-12-09T04:19:27.751Z",
     "status": 405,
@@ -7,4 +8,13 @@
     "message": "Method 'GET' is not supported.",
     "path": "/data"
 }
+
+```
+When you add data then try to add id null came
+```
+
+```
+When you add by application then add then duplicate key came
+```
+
 
