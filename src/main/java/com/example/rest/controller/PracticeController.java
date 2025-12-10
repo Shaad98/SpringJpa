@@ -2,7 +2,9 @@ package com.example.rest.controller;
 
 import org.springframework.web.bind.annotation.RestController;
 
+import com.example.rest.model.Patient;
 import com.example.rest.model.Student;
+import com.example.rest.repository.PatientRepository;
 import com.example.rest.service.StudentService;
 
 import java.util.List;
@@ -13,6 +15,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 // import org.springframework.web.bind.annotation.RequestParam;
 // import org.springframework.web.bind.annotation.PostMapping;
 // import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestParam;
+
 
 
 
@@ -22,6 +26,9 @@ public class PracticeController {
 
     @Autowired
     private StudentService studentService;
+
+    @Autowired
+    private PatientRepository patientRepository;
 
     @GetMapping("/data")
     // @Transactional
@@ -46,6 +53,17 @@ public class PracticeController {
     //     System.out.println(s);
     //     return student;
     // }
+
+
+    // Simply return null
+
+    // @GetMapping("/getSpecificPatient")
+    // public Patient getPatient() {
+    //     Patient p = patientRepository.findByName("Ravi");
+    //     System.out.println(p);
+    //     return p;
+    // }
+    
 
 
     
